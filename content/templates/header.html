@@ -23,9 +23,15 @@
             {% include 'navbar.html' %}
 
             <div class="navbar-actions">
-                <a href="{% url 'login' %}" class="btn-login">Login</a>
+                <a href="{% url 'login' %}" class="btn-login">
+                    Login
+                </a>
 
-                <a href="#order" class="btn-primary-custom">
+                <a href="{% url 'register' %}" class="btn-login">
+                    Register
+                </a>
+
+                <a href="{% url 'home' %}#order" class="btn-primary-custom">
                     Place an Order
                     <i class="bi bi-arrow-up-right"></i>
                 </a>
