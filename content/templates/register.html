@@ -1,0 +1,78 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Register | Class Assignment Help{% endblock %}
+
+{% block content %}
+
+<section class="auth-section">
+    <div class="container">
+
+        <div class="auth-card">
+
+            <div class="auth-heading">
+                <div class="auth-icon">
+                    <i class="bi bi-person-plus"></i>
+                </div>
+
+                <h2>Create Account</h2>
+                <p>Register to get started with Class Assignment Help.</p>
+            </div>
+
+            <form>
+
+                <div class="auth-form-group">
+                    <label>Full Name</label>
+                    <div class="auth-input">
+                        <i class="bi bi-person"></i>
+                        <input type="text" placeholder="Enter your full name">
+                    </div>
+                </div>
+
+                <div class="auth-form-group">
+                    <label>Email Address</label>
+                    <div class="auth-input">
+                        <i class="bi bi-envelope"></i>
+                        <input type="email" placeholder="Enter your email">
+                    </div>
+                </div>
+
+                <div class="auth-form-group">
+                    <label>Password</label>
+                    <div class="auth-input">
+                        <i class="bi bi-lock"></i>
+                        <input type="password" placeholder="Create a password">
+                    </div>
+                </div>
+
+                <div class="auth-form-group">
+                    <label>Confirm Password</label>
+                    <div class="auth-input">
+                        <i class="bi bi-shield-lock"></i>
+                        <input type="password" placeholder="Confirm your password">
+                    </div>
+                </div>
+
+                <button type="button" class="auth-submit-btn">
+                    Create Account <i class="bi bi-arrow-right"></i>
+                </button>
+
+            </form>
+
+            <div class="auth-switch">
+                Already have an account?
+                <a href="{% url 'login' %}">Login Here</a>
+            </div>
+
+            <div class="auth-home-link">
+                <a href="{% url 'home' %}">
+                    <i class="bi bi-arrow-left"></i> Back to Home
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

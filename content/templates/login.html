@@ -1,0 +1,62 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Login | Class Assignment Help{% endblock %}
+
+{% block content %}
+
+<section class="auth-section">
+    <div class="container">
+
+        <div class="auth-card">
+
+            <div class="auth-heading">
+                <div class="auth-icon">
+                    <i class="bi bi-person-circle"></i>
+                </div>
+
+                <h2>Welcome Back!</h2>
+                <p>Login to manage your assignments and orders.</p>
+            </div>
+
+            <form>
+
+                <div class="auth-form-group">
+                    <label>Email Address</label>
+                    <div class="auth-input">
+                        <i class="bi bi-envelope"></i>
+                        <input type="email" placeholder="Enter your email">
+                    </div>
+                </div>
+
+                <div class="auth-form-group">
+                    <label>Password</label>
+                    <div class="auth-input">
+                        <i class="bi bi-lock"></i>
+                        <input type="password" placeholder="Enter your password">
+                    </div>
+                </div>
+
+                <button type="button" class="auth-submit-btn">
+                    Login <i class="bi bi-arrow-right"></i>
+                </button>
+
+            </form>
+
+            <div class="auth-switch">
+                Don't have an account?
+                <a href="{% url 'register' %}">Create Account</a>
+            </div>
+
+            <div class="auth-home-link">
+                <a href="{% url 'home' %}">
+                    <i class="bi bi-arrow-left"></i> Back to Home
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

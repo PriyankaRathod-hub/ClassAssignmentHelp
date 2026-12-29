@@ -1,0 +1,36 @@
+
+<nav class="navbar navbar-expand-lg main-navbar">
+    <div class="container">
+
+        <a class="navbar-brand brand-logo" href="/">
+            <span class="brand-icon">
+                <i class="bi bi-journal-check"></i>
+            </span>
+            <span>Class<span class="brand-highlight">Assignment</span>Help</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            <i class="bi bi-list"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            {% include 'navbar.html' %}
+
+            <div class="navbar-actions">
+                <a href="{% url 'login' %}" class="btn-login">Login</a>
+
+                <a href="#order" class="btn-primary-custom">
+                    Place an Order
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</nav>
